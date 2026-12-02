@@ -1,0 +1,106 @@
+# 🍷 SRM Wine Quality – Exploratory Data Analysis (EDA)
+
+## 📌 Project Overview
+This project focuses on performing Exploratory Data Analysis (EDA) on the WineQT dataset to understand wine characteristics and their relationship with wine quality.
+
+The project uses Python libraries to clean, analyze, visualize, and interpret the dataset.
+
+## 🎯 Objectives
+- Understand the structure of the wine dataset.
+- Identify and handle missing values and duplicate records.
+- Perform descriptive statistical analysis.
+- Analyze individual variables and relationships between variables.
+- Identify potential outliers using the IQR method.
+- Study correlations between wine properties and quality.
+- Generate visualizations and an EDA report.
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Visual Studio Code
+
+## 📊 Analysis Performed
+1. Dataset loading and inspection
+2. Data cleaning and preprocessing
+3. Descriptive statistics
+4. Univariate analysis
+5. Bivariate analysis
+6. Multivariate analysis and correlation
+7. Outlier detection using IQR
+8. Distribution analysis and log transformation
+9. Binning and grouped analysis
+10. Key findings
+11. Conclusion
+12. References
+
+## 📁 Project Structure
+
+```text
+SRM-Wine-Quality-EDA/
+│
+├── wine_tasting_eda.py
+├── README.md
+├── WineQT.csv
+│
+└── outputs/
+    ├── Wine_Tasting_EDA_Report.txt
+    ├── WineQT_Cleaned.csv
+    │
+    └── figures/
+        ├── 01_univariate_distributions.png
+        ├── 02_quality_count.png
+        ├── 03_bivariate_boxplots.png
+        ├── 04_alcohol_vs_quality.png
+        ├── 05_correlation_heatmap.png
+        ├── 06_pairwise_relationships.png
+        ├── 07_outlier_boxplots.png
+        ├── 08_log_transformed_distributions.png
+        └── 09_alcohol_bands.png
+```
+
+## ⚙️ Installation and Execution
+
+**Step 1: Install Python libraries**
+
+```bash
+python -m pip install pandas numpy matplotlib seaborn
+```
+
+**Step 2: Place the dataset**
+
+Place `WineQT.csv` in the same folder as `wine_tasting_eda.py`.
+
+**Step 3: Run the project**
+
+```bash
+python wine_tasting_eda.py
+```
+
+## 📈 Project Outputs
+
+The program generates:
+- Cleaned numerical dataset in CSV format.
+- Detailed EDA text report.
+- Statistical summaries.
+- Data visualization charts.
+- Correlation heatmap.
+- Outlier analysis and distribution plots.
+
+## 🔍 Important Note
+This project focuses on Exploratory Data Analysis only. No machine-learning model is trained. Potential outliers are identified and reported but are not automatically removed.
+
+## 🎓 Academic Project
+**Institution:** SRM Institute of Science and Technology
+
+**Project Domain:** Applied Data Science
+
+**Project Title:** Wine Quality Testing – Exploratory Data Analysis
+
+## 📚 References
+- Pandas Documentation – https://pandas.pydata.org/docs/
+- NumPy Documentation – https://numpy.org/doc/
+- Matplotlib Documentation – https://matplotlib.org/
+- Seaborn Documentation – https://seaborn.pydata.org/
